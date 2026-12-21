@@ -93,9 +93,12 @@
         <a href="eleam.html">Represento una residencia ELEAM</a>
       </div>
     </div>
-    <!-- FOTO DE PORTADA: para cambiarla basta editar el src de esta imagen (y --pos si hace falta reencuadrar). -->
-    <figure class="hero-photo" style="--pos:center 55%">
-      <img src="assets/pelota-rodillas.webp" alt="Ejercicio terapéutico de rodillas con pelota durante una sesión a domicilio" width="1200" height="1161" fetchpriority="high">
+    <!-- FOTO DE PORTADA: collage v2 (web 4:5 y móvil 4:3). -->
+    <figure class="hero-photo">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/collage-portada-movil.webp" type="image/webp" width="800" height="600">
+        <img src="assets/collage-portada-web.webp" alt="Sesiones de kinesiología personalizada uno a uno: marcha con andador, ejercicio con banda elástica, pelota terapéutica y evaluación clínica a domicilio" width="800" height="1000" fetchpriority="high">
+      </picture>
     </figure>
   </div>
 </section>
