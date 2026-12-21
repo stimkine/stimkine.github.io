@@ -219,3 +219,221 @@ main>section:first-child:not(.hero){padding-top:clamp(3rem,7vw,5.5rem)}
 @media(prefers-reduced-motion:no-preference){.hero .wrap>div{animation:rise .7s ease both}.hero-photo{animation:rise .7s .1s ease both}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.plan,.btn{transition:none}}
 @media(max-width:560px){.btn{width:100%}header.top .btn{width:auto;padding:.6rem .95rem;font-size:.85rem}.cta-row{flex-direction:column}.contact dl{grid-template-columns:1fr}.contact dt{padding-top:.6rem}.dual-entry{flex-direction:column;align-items:flex-start}.service-pair{grid-template-columns:1fr}.service-card>img,.service-pair img{height:200px}}
+
+/* ============================================================
+   Páginas de comuna · sistema mineral, sobrio y clínico
+   Todo el bloque queda acotado a body.comuna-page.
+   Paleta: petróleo #12363E/#1F5560, pizarra #2E474E/#E8EFF0,
+   bosque/salvia #2A4A43/#6D877C y neutros minerales.
+   ============================================================ */
+body.comuna-page{
+  --bg:#E8EFF0;
+  --cream:#DCE6E8;
+  --card:#FFFFFF;
+  --ink:#12363E;
+  --muted:#2E474E;
+  --line:#C3D1D4;
+  --petrol:#1F5560;
+  --petrol-d:#12363E;
+  --sage:#6D877C;
+  --sage-d:#2A4A43;
+  --shadow:0 1px 2px rgba(18,54,62,.05),0 14px 34px rgba(18,54,62,.08);
+  --shadow-lg:0 2px 6px rgba(18,54,62,.07),0 24px 52px rgba(18,54,62,.12);
+  background:var(--bg);
+  color:var(--ink);
+}
+body.comuna-page a{color:var(--petrol-d)}
+body.comuna-page :focus-visible{outline-color:var(--petrol-d)}
+body.comuna-page h1,
+body.comuna-page h2,
+body.comuna-page h3{color:var(--petrol-d)}
+body.comuna-page p{color:var(--ink)}
+body.comuna-page .lead{color:var(--muted)}
+body.comuna-page .eyebrow{color:var(--sage-d)}
+body.comuna-page section>.wrap>h2+p,
+body.comuna-page section>.wrap>.eyebrow+h2+p{color:var(--muted)}
+
+/* Encabezado blanco: el logo oficial se mantiene nítido */
+body.comuna-page header.top{
+  background:rgba(255,255,255,.94);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(18,54,62,.04);
+}
+body.comuna-page .brand{color:var(--petrol-d)}
+body.comuna-page .menu-btn{border-color:var(--line);color:var(--petrol-d);background:#fff}
+body.comuna-page nav a{color:var(--ink)}
+body.comuna-page nav a:hover{color:var(--petrol);border-bottom-color:var(--sage)}
+body.comuna-page nav a.nav-eleam{
+  background:#E8EFF0;
+  border-color:var(--sage);
+  color:var(--petrol-d);
+}
+body.comuna-page nav a.nav-eleam:hover{background:var(--petrol);border-color:var(--petrol);color:#fff}
+body.comuna-page .icon-link{border-color:var(--line);background:#fff;color:var(--petrol-d)}
+body.comuna-page .icon-link:hover{background:#E8EFF0;border-color:var(--sage);color:var(--petrol-d)}
+body.comuna-page header.top .btn{
+  background:var(--petrol-d);
+  border-color:var(--petrol-d);
+  color:#fff;
+}
+body.comuna-page header.top .btn:hover{background:#1F5560;border-color:#1F5560;color:#fff}
+@media(max-width:1180px){
+  body.comuna-page nav{background:#fff;border-bottom-color:var(--line)}
+}
+
+/* Hero de marca, a sangre, petróleo profundo */
+body.comuna-page main>section.page-hero:first-child{
+  padding:clamp(2.8rem,7vw,5.2rem) 0 clamp(2.6rem,6vw,4.4rem);
+  background:
+    radial-gradient(90% 80% at 100% 0%,rgba(109,135,124,.18),transparent 52%),
+    linear-gradient(135deg,#12363E 0%,#1F5560 62%,#2A4A43 100%);
+  color:#E8EFF0;
+}
+body.comuna-page .page-hero+section{padding-top:clamp(2.4rem,5vw,3.6rem)}
+body.comuna-page .page-hero h1{color:#fff;max-width:18ch}
+body.comuna-page .page-hero .lead{color:#E8EFF0;max-width:40rem}
+body.comuna-page .page-hero p{color:#E8EFF0;max-width:62ch}
+body.comuna-page .page-hero .eyebrow{
+  display:inline-block;
+  margin:0 0 1.15rem;
+  padding:.38rem .9rem;
+  border-radius:999px;
+  background:#D5E0DC;
+  border:1px solid #B7C9C2;
+  color:#12363E;
+  letter-spacing:.14em;
+}
+body.comuna-page .page-hero .btn{
+  background:#E8EFF0;
+  border-color:#E8EFF0;
+  color:#12363E;
+  box-shadow:0 10px 24px rgba(8,24,28,.22);
+}
+body.comuna-page .page-hero .btn:hover{
+  background:#fff;
+  border-color:#fff;
+  color:#12363E;
+}
+body.comuna-page .page-hero .btn.alt{
+  background:transparent;
+  color:#E8EFF0;
+  border-color:#C3D1D4;
+  box-shadow:none;
+}
+body.comuna-page .page-hero .btn.alt:hover{
+  background:rgba(232,239,240,.1);
+  border-color:#E8EFF0;
+  color:#fff;
+}
+
+/* Lienzo mineral y bandas alternadas */
+body.comuna-page .band{background:#DCE6E8}
+body.comuna-page .band+.band{border-top:1px solid var(--line)}
+body.comuna-page main>section:not(.page-hero):not(.band){background:#E8EFF0}
+
+/* Cobertura local: tarjeta blanca elevada */
+body.comuna-page .page-hero+section.band>.wrap{
+  background:#fff;
+  border:1px solid var(--line);
+  border-left:4px solid #1F5560;
+  border-radius:22px;
+  padding:1.8rem 1.7rem 1.5rem;
+  box-shadow:var(--shadow);
+}
+body.comuna-page .page-hero+section.band>.wrap p:last-child{margin-bottom:0}
+
+/* Tarjetas clínicas */
+body.comuna-page .plan,
+body.comuna-page details,
+body.comuna-page .promo-box,
+body.comuna-page .boleta-box{
+  background:#fff;
+  border-color:var(--line);
+  box-shadow:var(--shadow);
+}
+body.comuna-page .plan h3,
+body.comuna-page summary{color:var(--petrol-d)}
+body.comuna-page .plan p,
+body.comuna-page details p,
+body.comuna-page .promo-box li,
+body.comuna-page .boleta-box li,
+body.comuna-page .promo-box .price-card p,
+body.comuna-page .boleta-box p,
+body.comuna-page .coverage-note{color:var(--muted)}
+body.comuna-page .plan li::before,
+body.comuna-page .promo-box li::before,
+body.comuna-page .boleta-box li::before{background:#6D877C}
+body.comuna-page details[open]{box-shadow:var(--shadow-lg);border-color:#B7C6C9}
+body.comuna-page summary::after{color:var(--sage-d)}
+
+/* Promoción: acento petróleo, sin tintes cálidos */
+body.comuna-page .promo-box{
+  border:1px solid #1F5560;
+  border-top:4px solid #12363E;
+  background:#fff;
+}
+body.comuna-page .promo-box .price-card{
+  background:#E8EFF0;
+  border:1px solid var(--line);
+}
+body.comuna-page .promo-box .price-card span{
+  display:block;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--sage-d);
+}
+body.comuna-page .promo-box .price-card strong{color:var(--petrol-d)}
+
+/* Boleta */
+body.comuna-page .boleta-box{
+  border-left:4px solid #2A4A43;
+}
+
+/* Botones de contenido, fuera del hero */
+body.comuna-page main .btn{
+  background:var(--petrol-d);
+  border-color:var(--petrol-d);
+  color:#fff;
+}
+body.comuna-page main .btn:hover{background:#1F5560;border-color:#1F5560;color:#fff}
+body.comuna-page main .page-hero .btn{
+  background:#E8EFF0;
+  border-color:#E8EFF0;
+  color:#12363E;
+}
+body.comuna-page main .page-hero .btn:hover{background:#fff;border-color:#fff;color:#12363E}
+body.comuna-page main .page-hero .btn.alt{
+  background:transparent;
+  color:#E8EFF0;
+  border-color:#C3D1D4;
+}
+body.comuna-page main .page-hero .btn.alt:hover{
+  background:rgba(232,239,240,.1);
+  border-color:#E8EFF0;
+  color:#fff;
+}
+
+/* Comunas y etiquetas */
+body.comuna-page .tags a{
+  background:#fff;
+  border-color:var(--line);
+  color:var(--petrol-d);
+}
+body.comuna-page .tags a:hover{background:var(--petrol-d);border-color:var(--petrol-d);color:#fff}
+
+/* Pie mineral profundo, distinto del crema de la portada */
+body.comuna-page footer{
+  background:#12363E;
+  border-top:0;
+  color:#D5E0E2;
+}
+body.comuna-page footer a{color:#E8EFF0}
+body.comuna-page footer a:hover{color:#fff}
+body.comuna-page footer small{color:#D5E0E2}
+
+@media(max-width:700px){
+  body.comuna-page .page-hero+section.band>.wrap{padding:1.4rem 1.2rem 1.2rem;border-radius:18px}
+  body.comuna-page .page-hero h1{max-width:none}
+}
