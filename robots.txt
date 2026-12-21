@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stimkine.github.io/sitemap.xml

@@ -2,10 +2,18 @@ const menuBtn = document.getElementById('menuBtn');
 const navMenu = document.getElementById('navMenu');
 
 if (menuBtn && navMenu) {
-  menuBtn.addEventListener('click', () => navMenu.classList.toggle('open'));
+  const setOpen = (open) => {
+    navMenu.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  };
+
+  menuBtn.addEventListener('click', () => {
+    setOpen(!navMenu.classList.contains('open'));
+  });
 
   navMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => navMenu.classList.remove('open'));
+    link.addEventListener('click', () => setOpen(false));
   });
 }
 
