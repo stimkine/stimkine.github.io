@@ -239,4 +239,25 @@ if (revealElements.length > 0) {
       nombre.focus();
     });
   });
+
+  const floatBtn = document.querySelector('.wa-float');
+  const agendaSection = document.getElementById('agenda');
+  const heroSection = document.querySelector('.hero');
+  if (floatBtn && agendaSection) {
+    let agendaInView = false;
+    const updateFloat = () => {
+      const pastHero = window.scrollY > ((heroSection && heroSection.offsetHeight) ? heroSection.offsetHeight * 0.35 : 180);
+      floatBtn.hidden = agendaInView || !pastHero;
+    };
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        agendaInView = entries.some((entry) => entry.isIntersecting);
+        updateFloat();
+      }, { threshold: 0.05 });
+      observer.observe(agendaSection);
+    }
+    updateFloat();
+    window.addEventListener('scroll', updateFloat, { passive: true });
+    window.addEventListener('resize', updateFloat);
+  }
 })();
