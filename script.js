@@ -117,10 +117,10 @@ if (revealElements.length > 0) {
       'Motivo de consulta: ' + motivoTexto,
       'Modalidad: ' + selectedModalidad(),
       'Número de sesiones: ' + sesiones.value,
-      'Horario preferido: ' + horario.value + ' (lunes a viernes, 9:00 a 22:00)'
+      'Horario preferido: ' + horario.value
     ];
     if (comentarioTexto) lines.push('Comentario: ' + comentarioTexto);
-    lines.push('', 'Quedo atento/a a su respuesta. Gracias.');
+    lines.push('', 'Gracias.');
     return lines.join('\n');
   };
 
@@ -212,8 +212,8 @@ if (revealElements.length > 0) {
     result.hidden = false;
     copyStatus.textContent = '';
     result.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    copyBtn.focus();
-    window.open(url, '_blank', 'noopener');
+    waLink.focus();
+    waLink.click();
   });
 
   copyBtn.addEventListener('click', () => {
