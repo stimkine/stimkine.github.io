@@ -52,7 +52,7 @@
 </script>
 <link rel="stylesheet" href="premium.css">
 </head>
-<body>
+<body class="home-page">
 
 <header class="top">
   <div class="wrap">
@@ -66,6 +66,7 @@
         <li><a href="#comunas">Comunas</a></li>
         <li><a class="nav-eleam" href="eleam.html">Para residencias (ELEAM)</a></li>
         <li><a href="evalkine.html">EvalKine</a></li>
+        <li><a href="#agenda">Agenda</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
       <div class="nav-social">
@@ -73,7 +74,7 @@
         <a class="icon-link" href="https://www.linkedin.com/company/stimkine/" rel="me noopener" target="_blank" aria-label="LinkedIn de StimKine"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6a2.5 2.5 0 0 1 2.48-2.5zM3 8.98h4v12H3zm7 0h3.8v1.64h.05A4.17 4.17 0 0 1 17.7 8.7c4 0 4.75 2.64 4.75 6.07v6.21h-4v-5.5c0-1.31 0-3-1.83-3s-2.11 1.43-2.11 2.9v5.6h-4z"/></svg></a>
       </div>
     </nav>
-    <a class="btn" href="https://wa.me/56989331095">WhatsApp</a>
+    <a class="btn" href="https://wa.me/56989331095?text=Hola%20StimKine%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n.">WhatsApp</a>
   </div>
 </header>
 
@@ -179,13 +180,42 @@
 <section class="band" id="servicios">
   <div class="wrap">
     <span class="eyebrow">Servicios</span>
-    <h2>Áreas de kinesiología y rehabilitación</h2>
-    <p>Atención domiciliaria para adolescentes, adultos y adultos mayores, con evaluación individual y seguimiento de cada caso. Incluye rehabilitación postoperatoria, dolor lumbar, lesiones deportivas y kinesiología adulto mayor.</p>
-    <div class="cols">
-      <div><h3>Postoperatoria</h3><p>Rehabilitación postoperatoria de rodilla, cadera y columna.</p></div>
-      <div><h3>Cardiometabólica</h3><p>Diabetes, obesidad, hipertensión y post-infarto.</p></div>
-      <div><h3>Musculoesquelética y deportiva</h3><p>Dolor lumbar, lesiones deportivas y readaptación funcional.</p></div>
-      <div><h3>Geriátrica</h3><p>Kinesiología adulto mayor: movilidad, equilibrio y prevención de caídas.</p></div>
+    <h2>Cuéntanos el motivo y partimos por evaluarte</h2>
+    <p>Atendemos a adolescentes, adultos y adultos mayores. Cada caso comienza con una evaluación kinésica y sigue con un plan uno a uno, a domicilio o en consulta en San Ramón (solo con hora agendada).</p>
+    <div class="help-grid">
+      <article class="help-card">
+        <h3>Evaluación kinésica y plan uno a uno</h3>
+        <p>Revisamos tu motivo de consulta, tu movilidad y lo que puedes hacer hoy. Con eso armamos un plan propio, no una rutina genérica.</p>
+        <button type="button" class="help-pick" data-motivo="Evaluación kinésica y plan uno a uno">Pedir hora por este motivo</button>
+      </article>
+      <article class="help-card">
+        <h3>Rehabilitación postoperatoria</h3>
+        <p>Acompañamos la recuperación después de una cirugía de rodilla, cadera o columna, con sesiones guiadas y seguimiento de tu avance.</p>
+        <button type="button" class="help-pick" data-motivo="Rehabilitación postoperatoria (rodilla, cadera, columna)">Pedir hora por este motivo</button>
+      </article>
+      <article class="help-card">
+        <h3>Dolor lumbar y kinesiología musculoesquelética</h3>
+        <p>Dolor lumbar, y molestias de hombro, rodilla, tobillo, cuello o espalda, incluidas tendinitis y sobrecargas.</p>
+        <div class="help-picks">
+          <button type="button" class="help-pick" data-motivo="Dolor lumbar">Pedir hora por dolor lumbar</button>
+          <button type="button" class="help-pick" data-motivo="Kinesiología musculoesquelética">Pedir hora por otra zona</button>
+        </div>
+      </article>
+      <article class="help-card">
+        <h3>Kinesiología deportiva y lesiones</h3>
+        <p>Para adolescentes, deportistas y adultos: evaluamos la lesión y acompañamos un retorno gradual a la actividad.</p>
+        <button type="button" class="help-pick" data-motivo="Kinesiología deportiva y lesiones">Pedir hora por este motivo</button>
+      </article>
+      <article class="help-card">
+        <h3>Kinesiología para adultos mayores</h3>
+        <p>Movilidad, equilibrio, fuerza y prevención de caídas, con un plan pensado para la vida diaria en casa.</p>
+        <button type="button" class="help-pick" data-motivo="Kinesiología para adultos mayores">Pedir hora por este motivo</button>
+      </article>
+      <article class="help-card">
+        <h3>Kinesiología cardiometabólica</h3>
+        <p>Ejercicio terapéutico para personas con diabetes, hipertensión, obesidad, sedentarismo o antecedentes cardiovasculares.</p>
+        <button type="button" class="help-pick" data-motivo="Kinesiología cardiometabólica">Pedir hora por este motivo</button>
+      </article>
     </div>
     <div class="cta-row"><a class="btn alt" href="servicios.html">Ver servicios en detalle</a></div>
   </div>
@@ -280,6 +310,133 @@
   </div>
 </section>
 
+<section class="band" id="agenda">
+  <div class="wrap">
+    <span class="eyebrow">Agenda</span>
+    <h2>Pide tu hora con un mensaje listo para WhatsApp</h2>
+    <p>Completa estos datos y te preparamos un mensaje claro. Tú lo revisas y lo envías. El sitio no guarda tus respuestas: solo se usan para armar ese mensaje.</p>
+    <p>Atendemos a domicilio en San Ramón, La Cisterna, La Florida, La Granja, San Miguel, San Joaquín, El Bosque, Lo Espejo, Pedro Aguirre Cerda, San Bernardo, Ñuñoa y Providencia, y otras comunas, consulta por la tuya. También puedes pedir hora en consulta en San Ramón, solo con hora agendada.</p>
+    <p class="agenda-note">Horario de atención: lunes a viernes, de 9:00 a 22:00. Si mencionamos valores: sesión individual $35.000 a domicilio y $25.000 en consulta; plan desde 10 sesiones (10 o más, según la evaluación) a $30.000 por sesión a domicilio o $20.000 en consulta. Puedes contratar el plan hasta el 31-01-2027 y conservas el valor promocional hasta terminar las sesiones. La evaluación inicial va junto a la primera sesión y la reevaluación, en la sesión final.</p>
+
+    <form class="agenda-form" id="agendaForm" novalidate>
+      <div class="agenda-grid">
+        <div class="field">
+          <label for="agendaNombre">Nombre <span class="req">obligatorio</span></label>
+          <input id="agendaNombre" name="nombre" type="text" autocomplete="name" required maxlength="80" aria-describedby="agendaNombreError">
+          <p class="field-error" id="agendaNombreError" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="agendaComuna">Comuna <span class="req">obligatorio</span></label>
+          <select id="agendaComuna" name="comuna" required aria-describedby="agendaComunaHint agendaComunaError">
+            <option value="">Elige tu comuna</option>
+            <option>San Ramón</option>
+            <option>La Cisterna</option>
+            <option>La Florida</option>
+            <option>La Granja</option>
+            <option>San Miguel</option>
+            <option>San Joaquín</option>
+            <option>El Bosque</option>
+            <option>Lo Espejo</option>
+            <option>Pedro Aguirre Cerda</option>
+            <option>San Bernardo</option>
+            <option>Ñuñoa</option>
+            <option>Providencia</option>
+            <option value="Otra comuna">Otra comuna</option>
+          </select>
+          <p class="field-hint" id="agendaComunaHint">Si no ves tu comuna, elige “Otra comuna” y escríbela. Atendemos esas 12 comunas y otras comunas, consulta por la tuya.</p>
+          <p class="field-error" id="agendaComunaError" hidden></p>
+        </div>
+
+        <div class="field field-span" id="agendaComunaOtraWrap" hidden>
+          <label for="agendaComunaOtra">Escribe tu comuna <span class="req">obligatorio</span></label>
+          <input id="agendaComunaOtra" name="comunaOtra" type="text" maxlength="60" aria-describedby="agendaComunaOtraError">
+          <p class="field-error" id="agendaComunaOtraError" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="agendaMotivo">Motivo de consulta <span class="req">obligatorio</span></label>
+          <select id="agendaMotivo" name="motivo" required aria-describedby="agendaMotivoError">
+            <option value="">Elige un motivo</option>
+            <option>Evaluación kinésica y plan uno a uno</option>
+            <option>Rehabilitación postoperatoria (rodilla, cadera, columna)</option>
+            <option>Dolor lumbar</option>
+            <option>Kinesiología musculoesquelética</option>
+            <option>Kinesiología deportiva y lesiones</option>
+            <option>Kinesiología para adultos mayores</option>
+            <option>Kinesiología cardiometabólica</option>
+            <option value="Otro motivo">Otro motivo</option>
+          </select>
+          <p class="field-error" id="agendaMotivoError" hidden></p>
+        </div>
+
+        <div class="field field-span" id="agendaMotivoOtroWrap" hidden>
+          <label for="agendaMotivoOtro">Cuéntanos el motivo <span class="req">obligatorio</span></label>
+          <input id="agendaMotivoOtro" name="motivoOtro" type="text" maxlength="120" aria-describedby="agendaMotivoOtroError">
+          <p class="field-error" id="agendaMotivoOtroError" hidden></p>
+        </div>
+
+        <fieldset class="field field-span" id="agendaModalidad" aria-describedby="agendaModalidadError">
+          <legend>Modalidad <span class="req">obligatorio</span></legend>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="modalidad" value="A domicilio" required> A domicilio</label>
+            <label class="choice"><input type="radio" name="modalidad" value="En consulta en San Ramón (solo con hora agendada)"> En consulta en San Ramón (solo con hora agendada)</label>
+          </div>
+          <p class="field-error" id="agendaModalidadError" hidden></p>
+        </fieldset>
+
+        <div class="field">
+          <label for="agendaSesiones">Número de sesiones <span class="req">obligatorio</span></label>
+          <select id="agendaSesiones" name="sesiones" required aria-describedby="agendaSesionesError">
+            <option value="">Elige una opción</option>
+            <option>Sesión individual</option>
+            <option>Plan desde 10 sesiones</option>
+            <option>Aún no sé, quiero orientarme</option>
+          </select>
+          <p class="field-error" id="agendaSesionesError" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="agendaHorario">Horario preferido <span class="req">obligatorio</span></label>
+          <select id="agendaHorario" name="horario" required aria-describedby="agendaHorarioHint agendaHorarioError">
+            <option value="">Elige un horario</option>
+            <option>Mañana (9:00 a 13:00)</option>
+            <option>Tarde (13:00 a 18:00)</option>
+            <option>Noche (18:00 a 22:00)</option>
+            <option>Sin preferencia</option>
+          </select>
+          <p class="field-hint" id="agendaHorarioHint">Opciones dentro de lunes a viernes, de 9:00 a 22:00.</p>
+          <p class="field-error" id="agendaHorarioError" hidden></p>
+        </div>
+
+        <div class="field field-span">
+          <label for="agendaComentario">Comentario <span class="opt">opcional</span></label>
+          <textarea id="agendaComentario" name="comentario" rows="3" maxlength="400"></textarea>
+        </div>
+      </div>
+
+      <p class="privacy-note">Usamos estos datos solo para componer el mensaje de WhatsApp. No se envían a un servidor de StimKine ni se guardan en este sitio.</p>
+      <p class="form-status" id="agendaFormStatus" role="alert" hidden></p>
+      <div class="cta-row agenda-actions">
+        <button class="btn" type="submit">Preparar mensaje de WhatsApp</button>
+      </div>
+    </form>
+
+    <div class="agenda-result" id="agendaResult" hidden>
+      <h3>Tu mensaje quedó listo</h3>
+      <p>Si WhatsApp no se abrió, copia el texto y pégalo en el chat. También puedes editar tus respuestas y volver a prepararlo.</p>
+      <label class="sr-only" for="agendaMensaje">Mensaje compuesto para WhatsApp</label>
+      <textarea id="agendaMensaje" readonly rows="10"></textarea>
+      <p class="copy-status" id="agendaCopyStatus" role="status" aria-live="polite"></p>
+      <div class="cta-row">
+        <button class="btn" type="button" id="agendaCopyBtn">Copiar mensaje</button>
+        <a class="btn alt" id="agendaWaLink" href="https://wa.me/56989331095" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        <button class="btn alt" type="button" id="agendaEditBtn">Editar respuestas</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contacto">
   <div class="wrap">
     <span class="eyebrow">Contacto</span>
@@ -287,7 +444,7 @@
     <p>Escríbenos por WhatsApp, te contamos valores y planes según tu caso. Cotizar no tiene compromiso.</p>
     <div class="cta-row"><a class="btn" href="https://wa.me/56989331095?text=Hola%20StimKine,%20quiero%20agendar%20una%20evaluaci%C3%B3n.">Escribir por WhatsApp</a></div>
     <dl>
-      <dt>WhatsApp</dt><dd><a href="https://wa.me/56989331095">+56 9 8933 1095</a></dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/56989331095?text=Hola%20StimKine%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n.">+56 9 8933 1095</a></dd>
       <dt>Correo</dt><dd><a href="mailto:stimkine@gmail.com">stimkine@gmail.com</a></dd>
       <dt>A domicilio</dt><dd>San Ramón, La Cisterna, La Florida, La Granja, San Miguel, San Joaquín, El Bosque, Lo Espejo, Pedro Aguirre Cerda, San Bernardo, Ñuñoa y Providencia, y otras comunas, consulta por la tuya.</dd>
       <dt>En consulta</dt><dd>Consulta en San Ramón, solo con hora agendada.</dd>
@@ -307,6 +464,7 @@
     <a class="share-wa" href="https://wa.me/?text=Kinesiolog%C3%ADa%20a%20domicilio%20StimKine%3A%20https%3A%2F%2Fstimkine.github.io%2F">Compartir por WhatsApp</a>
   </div>
 </footer>
+<a class="wa-float" href="https://wa.me/56989331095?text=Hola%20StimKine%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n." target="_blank" rel="noopener">WhatsApp</a>
 <script src="script.js"></script>
 </body>
 </html>

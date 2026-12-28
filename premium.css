@@ -547,3 +547,70 @@ body.comuna-page footer small{color:var(--footer-muted)}
   body.comuna-page .page-hero+section.band>.wrap{padding:1.4rem 1.2rem 1.2rem;border-radius:18px}
   body.comuna-page .page-hero h1{max-width:none}
 }
+
+/* ============================================================
+   Portada · servicios breves, agenda y WhatsApp
+   Todo el bloque queda acotado a body.home-page.
+   ============================================================ */
+body.home-page{padding-bottom:5.5rem}
+body.home-page .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body.home-page .help-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.2rem}
+body.home-page .help-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sage);border-radius:18px;padding:1.35rem 1.4rem 1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+body.home-page .help-card h3{margin-bottom:.4rem}
+body.home-page .help-card p{margin:0 0 1rem;color:var(--muted)}
+body.home-page .help-picks{display:flex;flex-direction:column;gap:.55rem;margin-top:auto}
+body.home-page .help-pick{margin-top:auto;align-self:flex-start;background:transparent;border:1px solid var(--sage);border-radius:999px;color:var(--petrol-d);font:inherit;font-weight:650;font-size:.9rem;padding:.55rem .95rem;cursor:pointer}
+body.home-page .help-picks .help-pick{margin-top:0}
+body.home-page .help-pick:hover{background:var(--cream);border-color:var(--sage-d)}
+body.home-page .agenda-note{color:var(--muted);font-size:.97rem}
+body.home-page .agenda-form,
+body.home-page .agenda-result{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.5rem 1.45rem 1.4rem;box-shadow:var(--shadow);margin-top:1.5rem}
+body.home-page .agenda-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.2rem}
+body.home-page .field{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+body.home-page .field-span{grid-column:1/-1}
+body.home-page .field label,
+body.home-page .field legend{font-weight:650;color:var(--petrol-d);font-size:.95rem}
+body.home-page .field legend{padding:0;margin-bottom:.15rem}
+body.home-page .req,body.home-page .opt{font-weight:550;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--sage-d)}
+body.home-page .opt{color:var(--muted)}
+body.home-page .field input,
+body.home-page .field select,
+body.home-page .field textarea,
+body.home-page .agenda-result textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .85rem}
+body.home-page .field textarea,
+body.home-page .agenda-result textarea{resize:vertical;min-height:6.5rem}
+body.home-page .field input:focus,
+body.home-page .field select:focus,
+body.home-page .field textarea:focus,
+body.home-page .agenda-result textarea:focus{outline:3px solid var(--petrol);outline-offset:2px;border-color:var(--petrol)}
+body.home-page .field [aria-invalid="true"]{border-color:#8a3b32}
+body.home-page .field-hint{margin:0;font-size:.88rem;color:var(--muted);max-width:none}
+body.home-page .field-error{margin:0;font-size:.88rem;color:#8a3b32;font-weight:600;max-width:none}
+body.home-page .choice-row{display:flex;flex-wrap:wrap;gap:.7rem}
+body.home-page .choice{display:flex;align-items:flex-start;gap:.55rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:14px;background:var(--bg);font-weight:550;color:var(--ink);cursor:pointer}
+body.home-page .choice input{width:auto;margin-top:.2rem}
+body.home-page .privacy-note{margin:1.2rem 0 0;color:var(--muted);font-size:.95rem;max-width:none}
+body.home-page .form-status{margin:1rem 0 0;color:#8a3b32;font-weight:650;max-width:none}
+body.home-page .agenda-actions{margin-top:1.1rem;padding-bottom:.4rem}
+body.home-page .agenda-result h3{margin-bottom:.5rem}
+body.home-page .copy-status{min-height:1.4rem;margin:.7rem 0 0;color:var(--sage-d);font-weight:650;max-width:none}
+body.home-page .wa-float{position:fixed;right:1rem;bottom:1rem;z-index:30;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.15rem;border-radius:999px;background:var(--petrol);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--petrol-d);box-shadow:0 10px 24px rgba(31,85,96,.22)}
+body.home-page .wa-float:hover{background:var(--petrol-d);color:#fff}
+body.home-page .agenda-form .btn,
+body.home-page .agenda-result .btn{width:auto}
+@media(max-width:900px){
+  body.home-page .help-grid{grid-template-columns:1fr 1fr}
+  body.home-page .agenda-grid{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  body.home-page .help-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  body.home-page{padding-bottom:6.2rem}
+  body.home-page .wa-float{right:.75rem;bottom:.75rem;width:auto;padding:.7rem 1rem;font-size:.92rem}
+  body.home-page .agenda-form .btn,
+  body.home-page .agenda-result .btn{width:100%}
+  body.home-page .help-pick{width:100%;align-self:stretch;text-align:center}
+  body.home-page .agenda-actions{padding-bottom:3.4rem}
+  body.home-page .agenda-result .cta-row{padding-bottom:3.4rem}
+}
